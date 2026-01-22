@@ -1,0 +1,324 @@
+/* ================= FONDO DE PANTALLA ================= */
+body {
+    /* La imagen debe estar en la carpeta web/img/fondo.jpg */
+    background-image: url('../img/fondo.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* Capa semitransparente para que el texto sea legible */
+.overlay {
+    background-color: rgba(255, 255, 255, 0.90); /* Blanco al 90% */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================= COLORES INSTITUCIONALES (INT) ================= */
+.bg-int-red {
+    background-color: #E00000 !important; /* Rojo Institucional */
+    color: white;
+}
+
+.text-int-red {
+    color: #E00000 !important;
+}
+
+/* Botón Negro Personalizado */
+.btn-int-black {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    transition: all 0.3s ease;
+}
+.btn-int-black:hover {
+    background-color: #333;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* ================= ESTILO DE TARJETAS (DASHBOARD) ================= */
+.card-menu {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 12px;
+    background-color: #fff;
+    border-left: 5px solid transparent; /* Borde invisible por defecto */
+}
+
+/* Efecto al pasar el mouse */
+.card-menu:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+    border-left: 5px solid #E00000; /* Borde rojo al hover */
+}
+
+/* ================= ICONOS CIRCULARES ================= */
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1.5rem;
+}
+
+/* Fondo gris claro para los iconos */
+.bg-light-gray {
+    background-color: #f8f9fa;
+}
+
+/* ================= ESTILOS DE FORMULARIOS (UNIFICADO) ================= */
+
+/* Contenedor blanco del formulario */
+.form-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* Títulos de las secciones (Línea roja abajo) */
+.section-title {
+    color: #E00000;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #E00000;
+    padding-bottom: 8px;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Campos Bloqueados (Readonly - Gris claro) */
+.input-bloqueado {
+    background-color: #e9ecef !important;
+    cursor: not-allowed;
+    border-color: #ced4da;
+    color: #495057;
+    font-weight: 500;
+}
+
+/* Botón Guardar Personalizado (Negro -> Rojo) */
+.btn-save-custom {
+    background-color: #000;
+    color: white;
+    font-weight: bold;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    width: 100%;
+    font-size: 1.1rem;
+    display: block;
+}
+
+.btn-save-custom:hover {
+    background-color: #E00000; /* Se vuelve rojo al pasar el mouse */
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(224, 0, 0, 0.3);
+}
+
+/* Checkbox y Radios personalizados (Color rojo) */
+.form-check-input:checked {
+    background-color: #E00000;
+    border-color: #E00000;
+}
+
+/* ... (Mantén todo lo anterior del body, navbar, cards, etc) ... */
+
+/* ================= ESTILOS ESPECÍFICOS PARA TABLAS ================= */
+
+/* Inputs dentro de tablas para que no ocupen mucho espacio */
+.table-input {
+    border: 1px solid #dee2e6;
+    background-color: white;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+    border-radius: 0.2rem;
+    width: 100%;
+    transition: all 0.2s;
+}
+
+/* Inputs de solo lectura en la tabla (parecen texto normal) */
+.input-transparente {
+    background-color: transparent !important;
+    border: none;
+    font-weight: 500;
+    color: #495057;
+    text-align: center;
+}
+
+/* Al editar (Admin), los inputs se vuelven blancos y con borde */
+.input-editable {
+    background-color: #fff !important;
+    border: 1px solid #ced4da;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+/* ... (Mantén todo lo anterior del body, overlay, navbar, forms, etc) ... */
+
+/* ================= ESTILOS DEL BUSCADOR (ADMIN) ================= */
+
+/* Select del tipo de búsqueda */
+.select-buscador {
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+    border-right: none;
+    border-radius: 5px 0 0 5px;
+    font-weight: 600;
+    color: #495057;
+}
+
+/* Input de búsqueda */
+.input-buscador {
+    border-left: none;
+    border-radius: 0 5px 5px 0;
+}
+
+/* Botón Buscar (Azul o Rojo según preferencia, aquí usamos el azul de Bootstrap modificado) */
+.btn-buscar {
+    background-color: #0d6efd;
+    border: none;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+.btn-buscar:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Encabezado de Tabla Institucional */
+.thead-int {
+    background-color: #a81818; 
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+/* Botones de acción en tabla (Pequeños) */
+.btn-action-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+    border-radius: 0.2rem;
+    transition: all 0.2s;
+}
+.btn-action-sm:hover {
+    transform: scale(1.1);
+}
+/* ... (Mantén todo lo anterior) ... */
+
+/* ================= ESTILOS PARA VER DETALLE ================= */
+
+/* Botón de Actualizar (Azul oscuro o Verde) */
+.btn-actualizar {
+    background-color: #000; /* Negro Institucional */
+    color: white;
+    font-weight: bold;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    width: 100%;
+    font-size: 1.1rem;
+    display: block;
+}
+
+.btn-actualizar:hover {
+    background-color: #0d6efd; /* Azul Bootstrap al hover para diferenciar de "Guardar" */
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+}
+
+/* Etiquetas de detalle (Unificadas) */
+.label-detalle {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #495057;
+    margin-bottom: 0.2rem;
+}
+
+/* Enlaces de archivo (PDF) */
+.link-archivo {
+    text-decoration: none;
+    color: #E00000;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: 0.2s;
+}
+.link-archivo:hover {
+    color: #a80000;
+    text-decoration: underline;
+}
+
+/* ... (Mantén todo lo anterior) ... */
+
+/* ================= ESTILOS DE IMPRESIÓN (REPORTES) ================= */
+@media print {
+    /* Ocultar elementos no necesarios en papel */
+    .no-imprimir, .overlay nav, .btn { 
+        display: none !important; 
+    }
+    
+    /* Ajustes para ahorrar tinta y limpiar la hoja */
+    body, .overlay { 
+        background: white !important; 
+        height: auto !important;
+    }
+    
+    .card, .form-card { 
+        border: none !important; 
+        box-shadow: none !important; 
+        padding: 0 !important;
+    }
+    
+    .container {
+        max-width: 100% !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Asegurar que las tablas se vean bien */
+    table { width: 100% !important; border-collapse: collapse !important; }
+    th, td { border: 1px solid #000 !important; padding: 5px !important; }
+}
+/* =========================================
+   ESTILOS ESPECÍFICOS - FORMULARIO BOTIQUÍN
+   ========================================= */
+
+/* Inputs de solo lectura que parecen texto normal en la tabla */
+.input-transparente {
+    background-color: transparent;
+    border: none;
+    width: 100%;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Inputs editables dentro de las celdas de la tabla */
+.table-input {
+    width: 100%;
+    padding: 4px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.table-input:focus {
+    border-color: #86b7fe;
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
